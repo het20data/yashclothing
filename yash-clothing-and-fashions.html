@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yash Clothing and Fashions</title>
+<meta name="claude:search" content="Online clothing shop for Yash Clothing and Fashions at Woolwich Market, London. Visitors browse, search and filter clothes, choose sizes, fill a basket and send the order by WhatsApp or email. Market stall look with a striped awning.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--ink:#2a1533;--soft:#f3eef5;--plum:#5b1a68;--gold:#f4a915;--line:#ddd0e2;--on:#fff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#18101c;--ink:#f4ecf6;--soft:#251a2b;--plum:#d99be6;--line:#46344f;--on:#210c27;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#18101c;--ink:#f4ecf6;--soft:#251a2b;--plum:#d99be6;--line:#46344f;--on:#210c27;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'DM Sans',system-ui,sans-serif}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.05;margin:0}
+.w{max-width:1100px;margin:auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:16px;padding-bottom:16px}
+header strong{font:800 1.2rem 'Bricolage Grotesque',sans-serif}
+a{color:var(--plum)}
+button,.btn,input,select{font:600 .95rem 'DM Sans',sans-serif;border-radius:6px;padding:10px 16px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+button,.btn{cursor:pointer;text-decoration:none;display:inline-block}
+.main{background:var(--plum);color:var(--on);border-color:var(--plum)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.awning{height:56px;background:repeating-linear-gradient(90deg,#5b1a68 0 40px,#f4a915 40px 80px);-webkit-mask:radial-gradient(20px at 50% 36px,#000 98%,#0000) 0 0/40px 100%,linear-gradient(#000 36px,#0000 36px);mask:radial-gradient(20px at 50% 36px,#000 98%,#0000) 0 0/40px 100%,linear-gradient(#000 36px,#0000 36px)}
+.hero{padding-top:48px;padding-bottom:56px}
+h1{font-size:clamp(2.6rem,8vw,5.5rem);max-width:12ch}
+.hero p{max-width:46ch;font-size:1.15rem}
+h2{font-size:2rem;margin-bottom:18px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.tools input{flex:1;min-width:180px}
+[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:28px 18px}
+.art{height:200px;background:var(--soft);display:grid;place-items:center}
+.art svg{width:130px;height:150px}
+.item h3{font-size:1.15rem;margin:12px 0 4px}
+.row{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-top:8px}
+.price{font:800 1.3rem 'Bricolage Grotesque',sans-serif}
+.visit{background:var(--soft);margin-top:64px;padding:48px 0}
+dialog{border:0;border-radius:10px;background:var(--bg);color:var(--ink);width:min(480px,94vw);padding:20px}
+dialog::backdrop{background:#0008}
+dialog input{width:100%;margin-top:8px}
+.line{border-bottom:1px solid var(--line);padding:8px 0}
+.line button{padding:2px 11px}
+footer{padding:28px 0}
+</style>
+</head>
+<body>
+<header class="w"><strong>Yash Clothing and Fashions</strong><button class="main" id="open">Basket (<span id="n">0</span>)</button></header>
+<div class="awning" aria-hidden="true"></div>
+<section class="w hero">
+<h1>Fresh style from Woolwich Market</h1>
+<p>Everyday clothing and occasion wear for women, men and children. Order online, then collect at the market or arrange delivery with us.</p>
+<a class="btn main" href="#shop">Shop the collection</a>
+</section>
+<main class="w" id="shop">
+<h2>The collection</h2>
+<div class="tools">
+<span id="cats"></span>
+<input id="q" type="search" placeholder="Search clothes" aria-label="Search clothes">
+<select id="sort" aria-label="Sort"><option value="">Featured</option><option value="1">Price: low to high</option><option value="-1">Price: high to low</option></select>
+</div>
+<div class="grid" id="grid"></div>
+</main>
+<section class="visit"><div class="w">
+<h2>Visit or message us</h2>
+<p>Woolwich Market, Beresford Square<br>London SE18 6BB</p>
+<p>Phone: <a href="tel:+447407836773">+44 7407 836773</a><br>Email: <a href="mailto:yashcloths2027@gmail.com">yashcloths2027@gmail.com</a></p>
+<a class="btn main" href="https://wa.me/447407836773" target="_blank" rel="noopener">Message on WhatsApp</a>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Woolwich+Market+Beresford+Square+SE18+6BB" target="_blank" rel="noopener">Get directions</a>
+</div></section>
+<footer class="w">© <span id="y"></span> Yash Clothing and Fashions</footer>
+<dialog id="bag" aria-label="Basket">
+<div class="row"><h2>Your basket</h2><button id="close">Close</button></div>
+<div id="lines"></div>
+<p class="price">Total <span id="total"></span></p>
+<input id="name" placeholder="Your name" aria-label="Your name">
+<input id="how" placeholder="Collect, or your delivery address" aria-label="Collection or delivery address">
+<p>Your order is sent as a message. We confirm stock, delivery cost and payment with you.</p>
+<a class="btn main" id="wa" target="_blank" rel="noopener">Send order on WhatsApp</a>
+<a class="btn" id="em">Send by email</a>
+</dialog>
+<script>
+const P=[
+["Printed summer dress","Women",18,"d","#c2387a","8 10 12 14 16"],
+["Embroidered kurti","Women",16,"d","#0f7c78","S M L XL"],
+["Occasion maxi gown","Women",35,"d","#5b1a68","8 10 12 14 16"],
+["Soft jersey top","Women",9,"t","#e0685a","S M L XL"],
+["Classic cotton T-shirt","Men",8,"t","#2f5fa8","S M L XL XXL"],
+["Casual button shirt","Men",15,"t","#4d7c4a","S M L XL XXL"],
+["Slim fit jeans","Men",22,"p","#34486b","30 32 34 36 38"],
+["Pullover hoodie","Men",20,"t","#56505c","S M L XL XXL"],
+["Girls’ party frock","Children",14,"d","#d9468c","2–3 4–5 6–7 8–9"],
+["Kids’ jogger set","Children",12,"p","#d98a0b","2–3 4–5 6–7 8–9"],
+["Lightweight scarf","Accessories",6,"s","#b23a48","One"],
+["Canvas tote bag","Accessories",7,"b","#8a6a3f","One"]];
+const S={d:"M45 10h40l-8 40 33 90H20l33-90z",t:"M40 15l15-7q10 12 20 0l15 7 30 30-18 18-12-11v88H40V52L28 63 10 45z",p:"M35 10h60l8 135H74l-9-90-9 90H27z",s:"M45 10h40v35L70 60l20 85H65L55 75 40 145H20L50 55 45 45z",b:"M25 55h80v90H25zM45 55V35q20-30 40 0v20h-9V38q-11-17-22 0v17z"};
+const $=i=>document.getElementById(i),gbp=v=>"£"+v.toFixed(2);
+let cat="All",bag={};
+try{bag=JSON.parse(localStorage.getItem("bag"))||{}}catch(e){}
+["All","Women","Men","Children","Accessories"].forEach(c=>{const b=document.createElement("button");b.textContent=c;b.setAttribute("aria-pressed",c==cat);b.onclick=()=>{cat=c;[...$("cats").children].forEach(x=>x.setAttribute("aria-pressed",x==b));draw()};$("cats").append(b," ")});
+function draw(){
+let l=P.map((p,i)=>[...p,i]).filter(p=>(cat=="All"||p[1]==cat)&&p[0].toLowerCase().includes($("q").value.toLowerCase()));
+const s=+$("sort").value;if(s)l.sort((a,b)=>(a[2]-b[2])*s);
+$("grid").innerHTML=l.map(([n,c,pr,sh,col,sz,i])=>`<article class="item"><div class="art"><svg viewBox="0 0 130 155" aria-hidden="true"><path fill="${col}" d="${S[sh]}"/></svg></div><h3>${n}</h3><div class="row"><span class="price">${gbp(pr)}</span><select id="s${i}" aria-label="Size for ${n}">${sz.split(" ").map(z=>`<option>${z}</option>`).join("")}</select></div><div class="row"><span>${c}</span><button class="main" onclick="add(${i},this)">Add to basket</button></div></article>`).join("")||"<p>No items match. Try another word or choose All.</p>";
+}
+function add(i,b){const k=i+"|"+$("s"+i).value;bag[k]=(bag[k]||0)+1;save();b.textContent="Added";setTimeout(()=>b.textContent="Add to basket",1000)}
+function change(k,d){bag[k]+=d;if(bag[k]<1)delete bag[k];save()}
+function save(){
+try{localStorage.setItem("bag",JSON.stringify(bag))}catch(e){}
+let t=0,n=0,txt=[],h="";
+for(const[k,q]of Object.entries(bag)){const[i,z]=k.split("|"),p=P[i];t+=p[2]*q;n+=q;txt.push(`${q} x ${p[0]} (size ${z}) ${gbp(p[2]*q)}`);h+=`<div class="line">${p[0]}, size ${z}<div class="row"><span>${gbp(p[2]*q)}</span><span><button aria-label="Remove one" onclick="change('${k}',-1)">−</button> ${q} <button aria-label="Add one" onclick="change('${k}',1)">+</button></span></div></div>`}
+$("n").textContent=n;$("total").textContent=gbp(t);$("lines").innerHTML=h||"<p>Your basket is empty. Add something from the collection.</p>";
+const m=encodeURIComponent(`Hello, I would like to order:\n${txt.join("\n")}\nTotal: ${gbp(t)}\nName: ${$("name").value}\nCollect or deliver: ${$("how").value}`);
+$("wa").href="https://wa.me/447407836773?text="+m;
+$("em").href="mailto:yashcloths2027@gmail.com?subject=New%20order&body="+m;
+$("wa").hidden=$("em").hidden=!n;
+}
+$("q").oninput=$("sort").onchange=draw;
+$("name").oninput=$("how").oninput=save;
+$("open").onclick=()=>$("bag").showModal();
+$("close").onclick=()=>$("bag").close();
+$("y").textContent=new Date().getFullYear();
+draw();save();
+</script>
+</body>
+</html>
